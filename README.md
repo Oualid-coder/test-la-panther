@@ -4,9 +4,7 @@ Site vitrine statique de l'agence de web design « La Panthère » : une page d'
 
 Ce dépôt contient le site dans son état initial, avant le travail d'optimisation du référencement, des performances et de l'accessibilité. La version optimisée se trouve dans le dépôt [`P4_referencementSEO`](https://github.com/Oualid-coder/P4_referencementSEO), qui reprend la même structure et les mêmes bibliothèques.
 
-## État du site dans cette version
-
-Ces points, constatés dans le code, sont ceux que la version optimisée corrige :
+## Points traités dans la version optimisée
 
 - `lang="Default"`, `<title>` réduit à « . » (accueil) ou « page2 » (contact), `<meta name="description">` vide.
 - Blocs de mots-clés cachés dans la page (texte en 1 px ou de la couleur du fond) et mots-clés répétés dans les attributs `alt`.
@@ -50,15 +48,4 @@ cd test-la-panther
 
 Ouvrir `index.html` dans un navigateur.
 
-Le formulaire de contact envoie ses données en AJAX à `includes/form_1.php` : son fonctionnement nécessite un serveur PHP capable d'envoyer des e-mails, et l'adresse du destinataire y est encore une valeur d'exemple.
-
-## Tests
-
-Le dépôt ne contient aucun test automatisé.
-
-## Points à confirmer
-
-- Le cadre du projet (formation, cahier des charges) n'apparaît pas dans le code.
-- L'origine du site (gabarit fourni ou non) n'est pas documentée dans le dépôt ; le rôle de « version de départ » est déduit de la comparaison avec `P4_referencementSEO`.
-- `style.css` référence `img/pageload-spinner.gif`, absent du dépôt.
-- Dans le formulaire, le champ « Comment nous avez-vous connu ? » est de type `email`, ce qui bloque vraisemblablement la validation d'une réponse en texte libre.
+Le formulaire de contact envoie ses données en AJAX à `includes/form_1.php` : son fonctionnement nécessite un serveur PHP capable d'envoyer des e-mails, et l'adresse du destinataire est à y renseigner.
